@@ -3,6 +3,14 @@
 Changes to assessment rule packs. Each pack version is R<year>.<month>.<day>.<n>.
 The app shows this file on its What's new page, next to the app's own release notes.
 
+## R2026.12.18.1 - 2026-12-18
+### New
+- **Zerto VPG checks** for the new Zerto assessment type, which reads Zerto Virtual Manager VPG List reports (CSV). They need application 26.12.001 or later and don't affect RVTools assessments. Older applications ignore them.
+  - High: VMs that share a failover IP address (`zerto-dup-failover-ip`), NICs with no failover network (`zerto-failover-network-unset`), and failover tests that use the live recovery network (`zerto-test-on-live-network`).
+  - Medium: NICs with no test network (`zerto-test-network-unset`), static re-IP with no IP, mask, gateway, or DNS server (`zerto-reip-incomplete`), VM journals with no hard limit (`zerto-journal-unlimited`), and RPO objectives longer than 15 minutes (`zerto-rpo-high`).
+  - Low: NICs that keep their production IP after failover (`zerto-keep-ip`), WAN compression turned off (`zerto-compression-off`), VPGs with no recovery folder (`zerto-no-recovery-folder`), every VPG at the same priority (`zerto-uniform-priority`), multi-VM VPGs that recover onto one host (`zerto-single-recovery-host`), and thick-provisioned recovery disks (`zerto-thick-recovery`).
+  - Info: no VPG keeps long-term retention copies (`zerto-no-ltr`).
+
 ## R2026.11.12.1 - 2026-11-12
 ### New
 - **ESXi hosts missing critical security patches** (`esxi-patch`, Critical, Security & Configuration). Compares each host's ESXi build with the first fixed build in these VMware advisories:

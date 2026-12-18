@@ -1,7 +1,7 @@
 {
-  "version": "R2026.11.12.1",
+  "version": "R2026.12.18.1",
   "schema": 1,
   "min_app": "26.10.001",
-  "published": "2026-11-12",
-  "description": "Adds VMware patch-level checks for critical and exploited VMSAs, five CPU and firmware advisories, and current guest OS lifecycle dates."
+  "published": "2026-12-18",
+  "description": "Adds 14 checks for the new Zerto VPG assessment: failover and test networks, re-IP settings, duplicate failover IPs, journal limits, RPO objectives, priorities, retention, recovery hosts, and recovery disk provisioning."
 }

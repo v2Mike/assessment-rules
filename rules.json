@@ -444,6 +444,76 @@
     "category": "Security & Configuration",
     "enabled": true
   },
+  "zerto-compression-off": {
+    "name": "Zerto: WAN compression is off for VPGs",
+    "category": "Networking",
+    "enabled": true
+  },
+  "zerto-dup-failover-ip": {
+    "name": "Zerto: VMs share a failover IP address",
+    "category": "Disaster Recovery",
+    "enabled": true
+  },
+  "zerto-failover-network-unset": {
+    "name": "Zerto: NICs have no failover network",
+    "category": "Disaster Recovery",
+    "enabled": true
+  },
+  "zerto-journal-unlimited": {
+    "name": "Zerto: VM journals have no size limit",
+    "category": "Storage",
+    "enabled": true
+  },
+  "zerto-keep-ip": {
+    "name": "Zerto: VMs keep their production IP addresses after failover",
+    "category": "Disaster Recovery",
+    "enabled": true
+  },
+  "zerto-no-ltr": {
+    "name": "Zerto: no VPG keeps long-term retention copies",
+    "category": "Disaster Recovery",
+    "enabled": true
+  },
+  "zerto-no-recovery-folder": {
+    "name": "Zerto: VPGs have no recovery folder",
+    "category": "Operational Hygiene",
+    "enabled": true
+  },
+  "zerto-reip-incomplete": {
+    "name": "Zerto: static re-IP settings are incomplete",
+    "category": "Disaster Recovery",
+    "enabled": true
+  },
+  "zerto-rpo-high": {
+    "name": "Zerto: VPG RPO objectives longer than 15 minutes",
+    "category": "Disaster Recovery",
+    "enabled": true
+  },
+  "zerto-single-recovery-host": {
+    "name": "Zerto: multi-VM VPGs recover onto a single host",
+    "category": "Availability & Resiliency",
+    "enabled": true
+  },
+  "zerto-test-network-unset": {
+    "name": "Zerto: NICs have no failover test network",
+    "category": "Disaster Recovery",
+    "enabled": true
+  },
+  "zerto-test-on-live-network": {
+    "name": "Zerto: failover tests use the live recovery network",
+    "category": "Disaster Recovery",
+    "enabled": true
+  },
+  "zerto-thick-recovery": {
+    "name": "Zerto: recovery disks are thick provisioned",
+    "category": "Storage",
+    "enabled": true
+  },
+  "zerto-uniform-priority": {
+    "name": "Zerto: every VPG has the same priority",
+    "category": "Disaster Recovery",
+    "enabled": true
+  },
   "zombie-files": {
     "name": "Orphaned (zombie) virtual disk files on datastores",
     "category": "Storage",
