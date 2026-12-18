@@ -3,6 +3,14 @@
 Changes to assessment rule packs. Each pack version is R<year>.<month>.<day>.<n>.
 The app shows this file on its What's new page, next to the app's own release notes.
 
+## R2026.12.18.2 - 2026-12-18
+### New
+- **Configured re-IP can't be applied** (`zerto-reip-blocked`, High, Disaster Recovery). NICs set to change IP address at failover on VMs where the customer's RVTools data shows VMware Tools not installed or not running, or a guest OS that VMware guest customization doesn't support. Needs application 26.12.002 or later and an RVTools assessment for the same customer.
+- **Failover tests keep the production IP address** (`zerto-test-ip-unset`, Medium, Disaster Recovery). NICs that change IP address in a real failover but keep their production address in a failover test.
+### Changed
+- `zerto-keep-ip` explains, from the customer's RVTools data, why each NIC keeps its IP (VMware Tools missing, stopped, or out of date, or an unsupported guest OS). When no VM in the report changes IP address, it's reported as Info: recovery relies on stretched or relocated subnets.
+- `zerto-test-on-live-network` (High) now calls out reachability back to production and name conflicts.
+
 ## R2026.12.18.1 - 2026-12-18
 ### New
 - **Zerto VPG checks** for the new Zerto assessment type, which reads Zerto Virtual Manager VPG List reports (CSV). They need application 26.12.001 or later and don't affect RVTools assessments. Older applications ignore them.

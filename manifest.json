@@ -1,7 +1,7 @@
 {
-  "version": "R2026.12.18.1",
+  "version": "R2026.12.18.2",
   "schema": 1,
   "min_app": "26.10.001",
   "published": "2026-12-18",
-  "description": "Adds 14 checks for the new Zerto VPG assessment: failover and test networks, re-IP settings, duplicate failover IPs, journal limits, RPO objectives, priorities, retention, recovery hosts, and recovery disk provisioning."
+  "description": "Zerto: re-IP cross-check against the customer's RVTools data, failover tests that keep the production IP, and stretched-subnet handling when no VM re-IPs."
 }

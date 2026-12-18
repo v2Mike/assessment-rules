@@ -465,7 +465,7 @@
     "enabled": true
   },
   "zerto-keep-ip": {
-    "name": "Zerto: VMs keep their production IP addresses after failover",
+    "name": "Zerto: VMs keep their production IP addresses after failover (Info when no VM re-IPs: stretched or relocated subnets)",
     "category": "Disaster Recovery",
     "enabled": true
   },
@@ -484,6 +484,11 @@
     "category": "Disaster Recovery",
     "enabled": true
   },
+  "zerto-reip-blocked": {
+    "name": "Zerto: configured re-IP can't be applied (VMware Tools or guest OS, from RVTools)",
+    "category": "Disaster Recovery",
+    "enabled": true
+  },
   "zerto-rpo-high": {
     "name": "Zerto: VPG RPO objectives longer than 15 minutes",
     "category": "Disaster Recovery",
@@ -492,6 +497,11 @@
   "zerto-single-recovery-host": {
     "name": "Zerto: multi-VM VPGs recover onto a single host",
     "category": "Availability & Resiliency",
+    "enabled": true
+  },
+  "zerto-test-ip-unset": {
+    "name": "Zerto: failover tests keep the production IP address",
+    "category": "Disaster Recovery",
     "enabled": true
   },
   "zerto-test-network-unset": {
