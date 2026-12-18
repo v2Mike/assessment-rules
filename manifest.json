@@ -1,7 +1,7 @@
 {
-  "version": "R2026.12.18.2",
+  "version": "R2026.12.18.3",
   "schema": 1,
   "min_app": "26.10.001",
   "published": "2026-12-18",
-  "description": "Zerto: re-IP cross-check against the customer's RVTools data, failover tests that keep the production IP, and stretched-subnet handling when no VM re-IPs."
+  "description": "Hyper-V assessment checks (33 rules) for the new Hyper-V collector: host and guest OS lifecycle, cluster failover capacity, checkpoints, integration services, storage, and virtual networking."
 }

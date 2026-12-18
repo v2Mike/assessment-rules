@@ -3,6 +3,14 @@
 Changes to assessment rule packs. Each pack version is R<year>.<month>.<day>.<n>.
 The app shows this file on its What's new page, next to the app's own release notes.
 
+## R2026.12.18.3 - 2026-12-18
+### New
+- **Hyper-V checks** for the new Hyper-V assessment type, which reads bundles from the Greyson Hyper-V collector (`Collect-HyperV.ps1`). They need application 26.12.003 or later and don't affect RVTools or Zerto assessments. Older applications ignore them.
+  - High: hosts on an unsupported Windows Server release (`hyperv-host-os-eol`), VMs on end-of-life operating systems (`hyperv-guest-eol`), clusters that can't restart every running VM after losing a node (`hyperv-n-plus-1`), CPU overcommit of 8:1 or more (`hyperv-cpu-overcommit-high`), volumes with less than 10% free (`hyperv-volume-full`), and checkpoints older than 30 days (`hyperv-checkpoint-old`).
+  - Medium: hosts within 13 months of Windows Server end of support (`hyperv-host-os-eol-soon`), hosts not rebooted in a year (`hyperv-host-uptime`), VMs on cluster nodes that aren't cluster roles (`hyperv-not-clustered`), running VMs on standalone hosts (`hyperv-standalone`), paused or down cluster nodes (`hyperv-node-down`), degraded Hyper-V Replica (`hyperv-replica-health`), CPU overcommit of 4:1 or more (`hyperv-cpu-overcommit`), hosts above the memory or CPU thresholds (`hyperv-host-hot`), volumes with less than 20% free (`hyperv-volume-low`), checkpoints older than 3 days (`hyperv-checkpoint`), VMs running on differencing disks without checkpoints (`hyperv-orphan-avhdx`), integration services that need an update (`hyperv-is-outdated`), and external virtual switches with one physical uplink (`hyperv-single-uplink`).
+  - Low: guest OS end of support within 13 months (`hyperv-guest-eol-soon`), VMs below the host's default configuration version (`hyperv-vm-version`), Generation 1 VMs (`hyperv-gen1`), Generation 2 VMs without Secure Boot (`hyperv-secure-boot`), legacy network adapters (`hyperv-legacy-nic`), VHD-format disks (`hyperv-vhd-format`), pass-through disks (`hyperv-pass-through`), shutdown, heartbeat, data exchange, or backup integration services turned off (`hyperv-is-disabled`), powered-off VMs (`hyperv-powered-off`), VM adapters not connected to a switch (`hyperv-nic-disconnected`), MAC address spoofing (`hyperv-mac-spoofing`), virtual switches on LBFO teams (`hyperv-lbfo`), and 1 Gb/s virtual switch uplinks (`hyperv-nic-1g`).
+  - Info: running VMs whose guest OS Hyper-V didn't report (`hyperv-guest-unknown`).
+
 ## R2026.12.18.2 - 2026-12-18
 ### New
 - **Configured re-IP can't be applied** (`zerto-reip-blocked`, High, Disaster Recovery). NICs set to change IP address at failover on VMs where the customer's RVTools data shows VMware Tools not installed or not running, or a guest OS that VMware guest customization doesn't support. Needs application 26.12.002 or later and an RVTools assessment for the same customer.

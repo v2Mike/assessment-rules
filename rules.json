@@ -104,14 +104,14 @@
     "category": "Lifecycle & Support",
     "enabled": true
   },
-  "esxi-patch": {
-    "name": "ESXi hosts missing critical security patches",
-    "category": "Security & Configuration",
-    "enabled": true
-  },
   "esxi-mixed": {
     "name": "Mixed ESXi versions within clusters",
     "category": "Lifecycle & Support",
+    "enabled": true
+  },
+  "esxi-patch": {
+    "name": "ESXi hosts missing critical security patches",
+    "category": "Security & Configuration",
     "enabled": true
   },
   "evc-mixed": {
@@ -202,6 +202,171 @@
   "hw-version": {
     "name": "Outdated VM hardware versions",
     "category": "Lifecycle & Support",
+    "enabled": true
+  },
+  "hyperv-checkpoint": {
+    "name": "Hyper-V: checkpoints kept longer than a change window",
+    "category": "Storage",
+    "enabled": true
+  },
+  "hyperv-checkpoint-old": {
+    "name": "Hyper-V: old checkpoints",
+    "category": "Storage",
+    "enabled": true
+  },
+  "hyperv-cpu-overcommit": {
+    "name": "Hyper-V: CPU overcommit is above the recommended ratio",
+    "category": "Capacity & Performance",
+    "enabled": true
+  },
+  "hyperv-cpu-overcommit-high": {
+    "name": "Hyper-V: CPU is heavily overcommitted",
+    "category": "Capacity & Performance",
+    "enabled": true
+  },
+  "hyperv-gen1": {
+    "name": "Hyper-V: Generation 1 VMs",
+    "category": "Lifecycle & Support",
+    "enabled": true
+  },
+  "hyperv-guest-eol": {
+    "name": "Hyper-V: VMs running end-of-life operating systems",
+    "category": "Lifecycle & Support",
+    "enabled": true
+  },
+  "hyperv-guest-eol-soon": {
+    "name": "Hyper-V: operating systems approaching end of support",
+    "category": "Lifecycle & Support",
+    "enabled": true
+  },
+  "hyperv-guest-unknown": {
+    "name": "Hyper-V: guest OS not reported for running VMs",
+    "category": "Operational Hygiene",
+    "enabled": true
+  },
+  "hyperv-host-hot": {
+    "name": "Hyper-V: hosts running hot",
+    "category": "Capacity & Performance",
+    "enabled": true
+  },
+  "hyperv-host-os-eol": {
+    "name": "Hyper-V: hosts run an unsupported Windows Server release",
+    "category": "Lifecycle & Support",
+    "enabled": true
+  },
+  "hyperv-host-os-eol-soon": {
+    "name": "Hyper-V: hosts approaching Windows Server end of support",
+    "category": "Lifecycle & Support",
+    "enabled": true
+  },
+  "hyperv-host-uptime": {
+    "name": "Hyper-V: hosts not rebooted in over a year",
+    "category": "Lifecycle & Support",
+    "enabled": true
+  },
+  "hyperv-is-disabled": {
+    "name": "Hyper-V: key integration services turned off",
+    "category": "Operational Hygiene",
+    "enabled": true
+  },
+  "hyperv-is-outdated": {
+    "name": "Hyper-V: integration services need an update",
+    "category": "Operational Hygiene",
+    "enabled": true
+  },
+  "hyperv-lbfo": {
+    "name": "Hyper-V: virtual switches built on LBFO NIC teams",
+    "category": "Networking",
+    "enabled": true
+  },
+  "hyperv-legacy-nic": {
+    "name": "Hyper-V: legacy network adapters",
+    "category": "Capacity & Performance",
+    "enabled": true
+  },
+  "hyperv-mac-spoofing": {
+    "name": "Hyper-V: MAC address spoofing allowed",
+    "category": "Security & Configuration",
+    "enabled": true
+  },
+  "hyperv-n-plus-1": {
+    "name": "Hyper-V: clusters can't restart all VMs if a node fails",
+    "category": "Availability & Resiliency",
+    "enabled": true
+  },
+  "hyperv-nic-1g": {
+    "name": "Hyper-V: virtual switches on 1 Gb/s uplinks",
+    "category": "Networking",
+    "enabled": true
+  },
+  "hyperv-nic-disconnected": {
+    "name": "Hyper-V: VM network adapters not connected to a switch",
+    "category": "Operational Hygiene",
+    "enabled": true
+  },
+  "hyperv-node-down": {
+    "name": "Hyper-V: cluster nodes not up",
+    "category": "Availability & Resiliency",
+    "enabled": true
+  },
+  "hyperv-not-clustered": {
+    "name": "Hyper-V: VMs on cluster nodes aren't highly available",
+    "category": "Availability & Resiliency",
+    "enabled": true
+  },
+  "hyperv-orphan-avhdx": {
+    "name": "Hyper-V: VMs running on differencing disks without checkpoints",
+    "category": "Storage",
+    "enabled": true
+  },
+  "hyperv-pass-through": {
+    "name": "Hyper-V: pass-through disks",
+    "category": "Storage",
+    "enabled": true
+  },
+  "hyperv-powered-off": {
+    "name": "Hyper-V: powered-off VMs",
+    "category": "Operational Hygiene",
+    "enabled": true
+  },
+  "hyperv-replica-health": {
+    "name": "Hyper-V: Hyper-V Replica health is degraded",
+    "category": "Availability & Resiliency",
+    "enabled": true
+  },
+  "hyperv-secure-boot": {
+    "name": "Hyper-V: Generation 2 VMs without Secure Boot",
+    "category": "Security & Configuration",
+    "enabled": true
+  },
+  "hyperv-single-uplink": {
+    "name": "Hyper-V: virtual switches with a single physical uplink",
+    "category": "Networking",
+    "enabled": true
+  },
+  "hyperv-standalone": {
+    "name": "Hyper-V: running VMs on standalone hosts",
+    "category": "Availability & Resiliency",
+    "enabled": true
+  },
+  "hyperv-vhd-format": {
+    "name": "Hyper-V: virtual disks in the legacy VHD format",
+    "category": "Storage",
+    "enabled": true
+  },
+  "hyperv-vm-version": {
+    "name": "Hyper-V: VMs on an older configuration version",
+    "category": "Lifecycle & Support",
+    "enabled": true
+  },
+  "hyperv-volume-full": {
+    "name": "Hyper-V: volumes nearly full",
+    "category": "Storage",
+    "enabled": true
+  },
+  "hyperv-volume-low": {
+    "name": "Hyper-V: volumes low on free space",
+    "category": "Storage",
     "enabled": true
   },
   "idle-capacity": {
@@ -479,13 +644,13 @@
     "category": "Operational Hygiene",
     "enabled": true
   },
-  "zerto-reip-incomplete": {
-    "name": "Zerto: static re-IP settings are incomplete",
+  "zerto-reip-blocked": {
+    "name": "Zerto: configured re-IP can't be applied (VMware Tools or guest OS, from RVTools)",
     "category": "Disaster Recovery",
     "enabled": true
   },
-  "zerto-reip-blocked": {
-    "name": "Zerto: configured re-IP can't be applied (VMware Tools or guest OS, from RVTools)",
+  "zerto-reip-incomplete": {
+    "name": "Zerto: static re-IP settings are incomplete",
     "category": "Disaster Recovery",
     "enabled": true
   },
