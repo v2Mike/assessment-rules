@@ -264,6 +264,11 @@
     "category": "Lifecycle & Support",
     "enabled": true
   },
+  "hyperv-ide-disk": {
+    "name": "Hyper-V: virtual disks on IDE controllers",
+    "category": "Storage",
+    "enabled": true
+  },
   "hyperv-is-disabled": {
     "name": "Hyper-V: key integration services turned off",
     "category": "Operational Hygiene",
@@ -345,7 +350,7 @@
     "enabled": true
   },
   "hyperv-standalone": {
-    "name": "Hyper-V: running VMs on standalone hosts",
+    "name": "Hyper-V: standalone hosts are single points of failure",
     "category": "Availability & Resiliency",
     "enabled": true
   },

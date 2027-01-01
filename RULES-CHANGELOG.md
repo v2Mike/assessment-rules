@@ -3,6 +3,12 @@
 Changes to assessment rule packs. Each pack version is R<year>.<month>.<day>.<n>.
 The app shows this file on its What's new page, next to the app's own release notes.
 
+## R2027.01.01.1 - 2027-01-01
+### New
+- **Virtual disks on IDE controllers** (`hyperv-ide-disk`, Medium, Storage). Counts virtual disks attached to IDE instead of SCSI and separates Generation 1 boot disks, which have to stay on IDE until the VM moves to Generation 2, from disks that can move to SCSI now. Needs application 27.1.001 or later.
+### Changed
+- `hyperv-standalone` is now High and reported per host: each standalone Hyper-V host is a single point of failure for the VMs it runs. With two or more standalone hosts it recommends joining them into a failover cluster. Needs application 27.1.001 or later; older applications keep reporting it as before.
+
 ## R2026.12.18.3 - 2026-12-18
 ### New
 - **Hyper-V checks** for the new Hyper-V assessment type, which reads bundles from the Greyson Hyper-V collector (`Collect-HyperV.ps1`). They need application 26.12.003 or later and don't affect RVTools or Zerto assessments. Older applications ignore them.
