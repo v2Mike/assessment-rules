@@ -3,6 +3,12 @@
 Changes to assessment rule packs. Each pack version is R<year>.<month>.<day>.<n>.
 The app shows this file on its What's new page, next to the app's own release notes.
 
+## R2027.01.02.1 - 2027-01-02
+### New
+- **Zerto live-state checks** for Zerto collector bundles (the ZVM API); VPG List reports carry none of this data. They need application 27.1.005 or later.
+  - High: VPGs with no failover test on record (`zerto-never-tested`) and VPGs not meeting their RPO or journal history SLA (`zerto-sla-not-met`).
+  - Medium: VPGs last failover-tested more than 12 months ago (`zerto-test-overdue`) and open, undismissed ZVM alerts (`zerto-open-alerts`).
+
 ## R2027.01.01.2 - 2027-01-01
 ### New
 - **Certificate and post-quantum checks** for collector bundles (vCenter, ESXi, Zerto Virtual Manager, and Hyper-V hosts). They need application 27.1.002 or later and the collectors from that release; RVTools exports carry no TLS data, and older applications ignore them.

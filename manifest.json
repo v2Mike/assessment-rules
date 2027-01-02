@@ -1,7 +1,7 @@
 {
-  "version": "R2027.01.01.2",
+  "version": "R2027.01.02.1",
   "schema": 1,
   "min_app": "26.10.001",
-  "published": "2027-01-01",
-  "description": "Certificate and post-quantum readiness checks for collector bundles, four exploited VMware vCenter and ESX advisories, vSphere 9 end of general support, and new Linux guest OS dates."
+  "published": "2027-01-02",
+  "description": "Zerto live-state checks for collector bundles: failover tests never run or overdue, VPGs not meeting their SLA, and open ZVM alerts."
 }

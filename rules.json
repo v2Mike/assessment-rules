@@ -669,6 +669,26 @@
     "category": "Disaster Recovery",
     "enabled": true
   },
+  "zerto-never-tested": {
+    "name": "Zerto: VPGs have no failover test on record (collector)",
+    "category": "Disaster Recovery",
+    "enabled": true
+  },
+  "zerto-test-overdue": {
+    "name": "Zerto: VPGs not failover-tested in the last year (collector)",
+    "category": "Disaster Recovery",
+    "enabled": true
+  },
+  "zerto-sla-not-met": {
+    "name": "Zerto: VPGs not meeting their RPO or journal history SLA (collector)",
+    "category": "Disaster Recovery",
+    "enabled": true
+  },
+  "zerto-open-alerts": {
+    "name": "Zerto: the ZVM has open alerts (collector)",
+    "category": "Operational Hygiene",
+    "enabled": true
+  },
   "zerto-no-ltr": {
     "name": "Zerto: no VPG keeps long-term retention copies",
     "category": "Disaster Recovery",
