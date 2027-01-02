@@ -38,5 +38,15 @@
     "version": "8.0",
     "end_of_general_support": "2027-10-11",
     "source": "https://support.broadcom.com/web/ecx/productlifecycle"
+  },
+  {
+    "version": "9.0",
+    "end_of_general_support": "2027-09-17",
+    "source": "https://blogs.vmware.com/cloud-foundation/2026/10/13/customer-favorite-capabilities-accelerating-your-path-to-vcf-9-1-1/"
+  },
+  {
+    "version": "9.1",
+    "end_of_general_support": "2028-08-12",
+    "source": "https://support.broadcom.com/web/ecx/productlifecycle"
   }
 ]

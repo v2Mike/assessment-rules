@@ -183,6 +183,76 @@
       "label": "Debian 12",
       "pattern": "debian gnu/linux 12\\b|debian 12\\b",
       "end_of_support": "2028-06-30"
+    },
+    {
+      "label": "Debian 13",
+      "pattern": "debian gnu/linux 13\\b|debian 13\\b",
+      "end_of_support": "2030-06-30"
+    },
+    {
+      "label": "RHEL 10",
+      "pattern": "red hat enterprise linux 10\\b",
+      "end_of_support": "2035-05-31"
+    },
+    {
+      "label": "Oracle Linux 9",
+      "pattern": "oracle linux 9\\b",
+      "end_of_support": "2032-06-30"
+    },
+    {
+      "label": "Oracle Linux 10",
+      "pattern": "oracle linux 10\\b",
+      "end_of_support": "2035-06-30"
+    },
+    {
+      "label": "CentOS Stream 9",
+      "pattern": "centos stream 9\\b|centos 9\\b",
+      "end_of_support": "2027-05-31"
+    },
+    {
+      "label": "CentOS Stream 10",
+      "pattern": "centos stream 10\\b|centos 10\\b",
+      "end_of_support": "2030-05-31"
+    },
+    {
+      "label": "Rocky Linux 8",
+      "pattern": "rocky linux 8\\b",
+      "end_of_support": "2029-05-31"
+    },
+    {
+      "label": "Rocky Linux 9",
+      "pattern": "rocky linux 9\\b",
+      "end_of_support": "2032-05-31"
+    },
+    {
+      "label": "Rocky Linux 10",
+      "pattern": "rocky linux 10\\b",
+      "end_of_support": "2035-05-31"
+    },
+    {
+      "label": "AlmaLinux 8",
+      "pattern": "almalinux 8\\b",
+      "end_of_support": "2029-03-01"
+    },
+    {
+      "label": "AlmaLinux 9",
+      "pattern": "almalinux 9\\b",
+      "end_of_support": "2032-05-31"
+    },
+    {
+      "label": "AlmaLinux 10",
+      "pattern": "almalinux 10\\b",
+      "end_of_support": "2035-05-31"
+    },
+    {
+      "label": "Ubuntu 26.04",
+      "pattern": "ubuntu (linux )?26\\.",
+      "end_of_support": "2031-05-31"
+    },
+    {
+      "label": "SLES 16",
+      "pattern": "suse linux enterprise( server)? 16\\b",
+      "end_of_support": "2035-11-30"
     }
   ]
 }

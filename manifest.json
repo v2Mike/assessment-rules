@@ -1,7 +1,7 @@
 {
-  "version": "R2027.01.01.1",
+  "version": "R2027.01.01.2",
   "schema": 1,
   "min_app": "26.10.001",
-  "published": "2026-12-18",
-  "description": "Hyper-V assessment checks (33 rules) for the new Hyper-V collector: host and guest OS lifecycle, cluster failover capacity, checkpoints, integration services, storage, and virtual networking."
+  "published": "2027-01-01",
+  "description": "Certificate and post-quantum readiness checks for collector bundles, four exploited VMware vCenter and ESX advisories, vSphere 9 end of general support, and new Linux guest OS dates."
 }

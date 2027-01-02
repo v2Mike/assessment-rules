@@ -3,6 +3,24 @@
 Changes to assessment rule packs. Each pack version is R<year>.<month>.<day>.<n>.
 The app shows this file on its What's new page, next to the app's own release notes.
 
+## R2027.01.01.2 - 2027-01-01
+### New
+- **Certificate and post-quantum checks** for collector bundles (vCenter, ESXi, Zerto Virtual Manager, and Hyper-V hosts). They need application 27.1.002 or later and the collectors from that release; RVTools exports carry no TLS data, and older applications ignore them.
+  - High: expired certificates on management endpoints (`tls-cert-expired`) and certificates with RSA keys under 2048 bits, elliptic-curve keys under 256 bits, or SHA-1/MD5 signatures (`tls-cert-weak`).
+  - Medium: certificates expiring within 60 days (`tls-cert-expiring`) and endpoints that still accept TLS 1.0 or 1.1 (`tls-legacy-protocol`).
+  - Low: self-signed certificates (`tls-cert-self-signed`) and post-quantum readiness (`tls-pq-readiness`): endpoints that don't negotiate hybrid ML-KEM key exchange (X25519MLKEM768) and certificates with RSA or elliptic-curve keys, which NIST IR 8547 (final, October 2026) deprecates after 2030 and disallows after 2035.
+- **VMware patch advisories**, all with a CVE in the CISA Known Exploited Vulnerabilities catalog for vCenter:
+  - VMSA-2026-0009 (vCenter Directory Service authentication bypass, CVE-2026-123890): fixed in vCenter 8.0 Update 3m, 9.0.2.0200, and 9.1.1.0200.
+  - VMSA-2026-0011 (vCenter authentication bypass CVE-2026-123903 and six more; ESX I/O filter remote code execution and XHCI escape): vCenter 8.0 Update 3m, 9.0.2.0300, 9.1.2.0; ESXi 8.0 Update 3m, ESX 9.0.2.0200, 9.1.2.0.
+  - VMSA-2026-0012 (vCenter command injection and SSRF, CVE-2026-149566 exploited since December 30; ESX SVGA escape): vCenter 8.0 Update 3n, 9.0.2.0400, 9.1.2.0100; ESX builds as for VMSA-2026-0011.
+  - VMSA-2024-0012 (vCenter DCERPC heap overflow CVE-2024-37079, exploited since January 2026): vCenter 8.0 Update 2d, 8.0 Update 1e, 7.0 Update 3r.
+- **vSphere 9 end of general support:** 9.0 on 2027-09-17 (three and a half weeks before 8.0) and 9.1 on 2028-08-12.
+- **Guest OS lifecycle:** RHEL 10, Oracle Linux 9 and 10, CentOS Stream 9 (ends 2027-05-31) and 10, Rocky Linux and AlmaLinux 8 to 10, Ubuntu 26.04, SLES 16, and Debian 13.
+### Changed
+- VMSA-2026-0006 (vCenter and ESXi) is now marked exploited: CVE-2026-59310 (vCenter Syslog path traversal, used by ransomware) and CVE-2026-41709 (ESX) are in the CISA catalog.
+- Windows Server 2016 reaches end of support on 2027-01-12 as already listed; paid Extended Security Updates through Azure Arc run to 2030-01-08.
+
+
 ## R2027.01.01.1 - 2027-01-01
 ### New
 - **Virtual disks on IDE controllers** (`hyperv-ide-disk`, Medium, Storage). Counts virtual disks attached to IDE instead of SCSI and separates Generation 1 boot disks, which have to stay on IDE until the VM moves to Generation 2, from disks that can move to SCSI now. Needs application 27.1.001 or later.

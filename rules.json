@@ -469,6 +469,36 @@
     "category": "Storage",
     "enabled": true
   },
+  "tls-cert-expired": {
+    "name": "Expired certificates on management endpoints",
+    "category": "Security & Configuration",
+    "enabled": true
+  },
+  "tls-cert-expiring": {
+    "name": "Management certificates expiring within 60 days",
+    "category": "Security & Configuration",
+    "enabled": true
+  },
+  "tls-cert-self-signed": {
+    "name": "Self-signed certificates on management endpoints",
+    "category": "Security & Configuration",
+    "enabled": true
+  },
+  "tls-cert-weak": {
+    "name": "Management certificates with weak keys or SHA-1/MD5 signatures",
+    "category": "Security & Configuration",
+    "enabled": true
+  },
+  "tls-legacy-protocol": {
+    "name": "Management endpoints accept TLS 1.0 or 1.1",
+    "category": "Security & Configuration",
+    "enabled": true
+  },
+  "tls-pq-readiness": {
+    "name": "Post-quantum readiness: classical key exchange and quantum-vulnerable certificate keys",
+    "category": "Security & Configuration",
+    "enabled": true
+  },
   "tools-missing": {
     "name": "VMware Tools not installed or not running",
     "category": "Operational Hygiene",

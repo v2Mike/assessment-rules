@@ -50,6 +50,7 @@
     "summary": "ESX VMXNET3 out-of-bounds write that allows escape from a VM to the host, plus VM deployment and logging flaws",
     "cves": ["CVE-2026-47876", "CVE-2026-41703", "CVE-2026-41709"],
     "cvss": 9.3,
+    "exploited": true,
     "published": "2026-07-29",
     "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/38017",
     "fixed": [
@@ -67,6 +68,7 @@
     "summary": "vCenter Directory Service authentication bypass and Syslog directory traversal",
     "cves": ["CVE-2026-59309", "CVE-2026-59310"],
     "cvss": 9.8,
+    "exploited": true,
     "published": "2026-07-29",
     "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/38017",
     "fixed": [
@@ -76,5 +78,102 @@
       {"version": "8.0.2", "build": 25624321, "release": "vCenter 8.0 Update 2f"}
     ],
     "no_fix": ["7.0"]
+  },
+  {
+    "id": "VMSA-2024-0012/vcenter",
+    "vmsa": "VMSA-2024-0012",
+    "product": "vcenter",
+    "summary": "vCenter DCERPC heap overflows (remote code execution) and local privilege escalation",
+    "cves": ["CVE-2024-37079", "CVE-2024-37080", "CVE-2024-37081"],
+    "cvss": 9.8,
+    "exploited": true,
+    "published": "2024-06-17",
+    "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/24453",
+    "fixed": [
+      {"version": "8.0.2", "build": 23929136, "release": "vCenter 8.0 Update 2d"},
+      {"version": "8.0.1", "build": 24005165, "release": "vCenter 8.0 Update 1e"},
+      {"version": "7.0.3", "build": 24026615, "release": "vCenter 7.0 Update 3r"}
+    ]
+  },
+  {
+    "id": "VMSA-2026-0009/vcenter",
+    "vmsa": "VMSA-2026-0009",
+    "product": "vcenter",
+    "summary": "vCenter Directory Service authentication bypass (unauthenticated, over the network)",
+    "cves": ["CVE-2026-123890"],
+    "cvss": 9.8,
+    "exploited": true,
+    "published": "2026-11-19",
+    "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39495",
+    "fixed": [
+      {"version": "9.1.1", "build": 25901347, "release": "vCenter 9.1.1.0200"},
+      {"version": "9.0.2", "build": 25901331, "release": "vCenter 9.0.2.0200"},
+      {"version": "8.0.3", "build": 25934264, "release": "vCenter 8.0 Update 3m"}
+    ],
+    "no_fix": ["7.0"]
+  },
+  {
+    "id": "VMSA-2026-0011/vcenter",
+    "vmsa": "VMSA-2026-0011",
+    "product": "vcenter",
+    "summary": "vCenter Directory Service authentication bypass (separate from VMSA-2026-0009), root file write from a backup archive, Directory Service denial of service, and local privilege escalation",
+    "cves": ["CVE-2026-123903", "CVE-2026-123904", "CVE-2026-123905", "CVE-2026-123906", "CVE-2026-123907", "CVE-2026-123908", "CVE-2026-123909"],
+    "cvss": 9.8,
+    "exploited": true,
+    "published": "2026-11-24",
+    "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626",
+    "fixed": [
+      {"version": "9.1.2", "build": 25946533, "release": "vCenter 9.1.2.0"},
+      {"version": "9.0.2", "build": 25937208, "release": "vCenter 9.0.2.0300"},
+      {"version": "8.0.3", "build": 25934264, "release": "vCenter 8.0 Update 3m"}
+    ],
+    "no_fix": ["7.0"]
+  },
+  {
+    "id": "VMSA-2026-0011/esxi",
+    "vmsa": "VMSA-2026-0011",
+    "product": "esxi",
+    "summary": "ESX I/O filter service heap overflow and use-after-free (remote code execution), XHCI out-of-bounds write (escape from a VM), VMkernel overflow, and Secure Boot and signature verification bypasses",
+    "cves": ["CVE-2026-123910", "CVE-2026-123911", "CVE-2026-123912", "CVE-2026-123913", "CVE-2026-123914", "CVE-2026-123915", "CVE-2026-123916"],
+    "cvss": 9.8,
+    "published": "2026-11-24",
+    "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626",
+    "fixed": [
+      {"version": "9.1.2", "build": 25946735, "release": "ESX 9.1.2.0"},
+      {"version": "9.0.2", "build": 25953133, "release": "ESX 9.0.2.0200"},
+      {"version": "8.0.3", "build": 25926933, "release": "ESXi 8.0 Update 3m"}
+    ],
+    "no_fix": ["7.0"]
+  },
+  {
+    "id": "VMSA-2026-0012/vcenter",
+    "vmsa": "VMSA-2026-0012",
+    "product": "vcenter",
+    "summary": "vCenter file-based backup SMB command injection, sendmail command injection, and unauthenticated API Gateway server-side request forgery",
+    "cves": ["CVE-2026-149565", "CVE-2026-149566", "CVE-2026-149567"],
+    "cvss": 8.8,
+    "exploited": true,
+    "published": "2026-12-17",
+    "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+    "fixed": [
+      {"version": "9.1.2", "build": 26005978, "release": "vCenter 9.1.2.0100"},
+      {"version": "9.0.2", "build": 26013648, "release": "vCenter 9.0.2.0400"},
+      {"version": "8.0.3", "build": 26005925, "release": "vCenter 8.0 Update 3n"}
+    ]
+  },
+  {
+    "id": "VMSA-2026-0012/esxi",
+    "vmsa": "VMSA-2026-0012",
+    "product": "esxi",
+    "summary": "ESX SVGA heap out-of-bounds access that allows escape from a VM with 3D acceleration to the host",
+    "cves": ["CVE-2026-149556"],
+    "cvss": 9.3,
+    "published": "2026-12-17",
+    "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+    "fixed": [
+      {"version": "9.1.2", "build": 25946735, "release": "ESX 9.1.2.0"},
+      {"version": "9.0.2", "build": 25953133, "release": "ESX 9.0.2.0200"},
+      {"version": "8.0.3", "build": 25926933, "release": "ESXi 8.0 Update 3m"}
+    ]
   }
 ]
